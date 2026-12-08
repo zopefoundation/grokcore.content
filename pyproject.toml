@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "grokcore.content"
-version = "5.1.dev0"
+version = "5.1"
 description = "Base content types for Grok"
 license = "ZPL-2.0"
 classifiers = [
